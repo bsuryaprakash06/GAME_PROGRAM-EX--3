@@ -75,3 +75,6 @@ This experiment demonstrates how to customize the default Third Person Character
 
 ### Result
 Successfully replaced the default Third Person Character mesh with a custom Ninja character and implemented idle and walking animations using Animation Blueprints, AnimGraphs, and Blend Spaces in Unreal Engine.
+
+### License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
